@@ -10,3 +10,7 @@
 6. Save the file
 7. Restart server
 8. You're done!
+
+# Configuration
+- [Configuration Usage](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+- [Messages Styling (Hover, Click, RGB)](https://docs.adventure.kyori.net/minimessage.html#usage)
