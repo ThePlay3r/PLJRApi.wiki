@@ -13,4 +13,4 @@
 
 # Configuration
 - [Configuration Usage](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
-- [Messages Styling (Hover, Click, RGB)](https://docs.adventure.kyori.net/minimessage.html#usage)
+- [Messages Styling (Hover, Click, RGB)](https://docs.adventure.kyori.net/minimessage.html#the-components)
