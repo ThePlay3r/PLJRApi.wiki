@@ -2,7 +2,7 @@
 ----
 
 # How to setup:
-1. Put `PLJRApi.jar` into your plugins folder.
+1. Put `[PLJRApi.jar](https://github.com/ThePlay3r/PLJRApi/releases)` into your plugins folder.
 2. Restart server
 3. Go to `plugins/PLJRApi/config.yml`
 4. Find MySQL Setup
