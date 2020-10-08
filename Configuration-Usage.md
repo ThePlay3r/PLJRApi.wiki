@@ -78,3 +78,11 @@ example:
  volume: 1 # Volume of the sound.
  pitch: 1 # Pitch of the sound.
 ```
+
+### ScoreBoard
+```yaml
+example:
+ - "§a§lTitle" # Title of the ScoreBoard
+ - "" # Line of the ScoreBoard, you can have up to 15 unique lines.
+ - "§r" # You can use this symbol to make sure you don't have any repeating lines. (In this example, you will have a ScoreBoard with 2 empty spaces)
+```
