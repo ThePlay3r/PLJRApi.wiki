@@ -11,7 +11,7 @@ example:
  lore: #List of Strings that will be the lore (Default: none)
   - "§7You better take some"
   - "§7sunglasses for this one!"
- enchantments: #List of XEnchantements of Enchantements (Default: none)
+ enchantments: #List of XEnchantements or Enchantements (Default: none)
   #Format: <ENCHANT>:<LEVEL>
   - "DURABILITY:3"
 ```
